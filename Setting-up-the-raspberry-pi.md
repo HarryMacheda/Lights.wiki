@@ -1,0 +1,26 @@
+# Setting up the config
+## Operating system
+### Imager
+To install the OS we use "Raspberry Pi OS" which images a microUSB Card.
+The installer can be downloaded from [here](https://www.raspberrypi.com/software/)
+### Write to drive
+Using a microUSB reader plug the drive into your computer.
+Running the Raspberry Pi Imager select the following:
+1. Raspberry Pi Device: Raspberry Pi 3 (or your version of pi)
+2. Operating system: Use recommended OS
+3. Storage: Select your sd card
+
+Then click next
+You will then have the option to edit the seetings here you can configure the pi to run headless, and allow control from other computers  
+## General Settings
+In the general tab of settings we want to:
+* Set hostname to allow us to discover the device easier.
+* Set username and password to protect your device remeber for later
+* Configure your wifi
+    1. This should auto poulate with the credentials of the network you are currently connected with (if using wifi).
+    2. Otherwise you should enter the details of the network the device should use.
+    3. Set the country to your countries code.
+## Services
+Here we want to enable ssh and use password authentication.
+## setting up SPI Device
+
