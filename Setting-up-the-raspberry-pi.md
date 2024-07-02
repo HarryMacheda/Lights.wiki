@@ -29,7 +29,7 @@ Here we want to enable ssh and use password authentication.
 
 ![](https://github.com/HarryMacheda/Lights/blob/main/Documentation/Images/Wiki/Set%20up/Installing%20Raspberry%20PI/Imager-Settings-Services.png)
 
-## setting up SPI Device
+## Setting up SPI Device
 Once you have imaged the sd card we now need to enable the spi device so we can communicate with the LEDS.
 To do this open the devices boot drive (the one you just imaged this may require removing the devices and reinserting it)
 
