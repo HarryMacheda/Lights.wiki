@@ -21,6 +21,7 @@ In the general tab of settings we want to:
     1. This should auto poulate with the credentials of the network you are currently connected with (if using wifi).
     2. Otherwise you should enter the details of the network the device should use.
     3. Set the country to your countries code.
+
 ![](https://github.com/HarryMacheda/Lights/blob/main/Documentation/Images/Wiki/Set%20up/Installing%20Raspberry%20PI/Imager-Settings-General.png)
 
 ## Services
@@ -28,6 +29,7 @@ Here we want to enable ssh and use password authentication.
 ## setting up SPI Device
 Once you have imaged the sd card we now need to enable the spi device so we can communicate with the LEDS.
 To do this open the devices boot drive (the one you just imaged this may require removing the devices and reinserting it)
+
 ![](https://github.com/HarryMacheda/Lights/blob/main/Documentation/Images/Wiki/Set%20up/Installing%20Raspberry%20PI/Imager-Settings-Services.png)
 
 * Open the config.txt file
