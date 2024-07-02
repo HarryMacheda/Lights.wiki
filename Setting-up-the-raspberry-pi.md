@@ -1,9 +1,8 @@
-# Setting up the config
-## Operating system
-### Imager
+# Operating system
+## Imager
 To install the OS we use "Raspberry Pi OS" which images a microUSB Card.
 The installer can be downloaded from [here](https://www.raspberrypi.com/software/)
-### Write to drive
+## Write to drive
 Using a microUSB reader plug the drive into your computer.
 Running the Raspberry Pi Imager select the following:
 1. Raspberry Pi Device: Raspberry Pi 3 (or your version of pi)
@@ -13,7 +12,7 @@ Running the Raspberry Pi Imager select the following:
 
 Then click next
 You will then have the option to edit the seetings here you can configure the pi to run headless, and allow control from other computers  
-## General Settings
+# General Settings
 In the general tab of settings we want to:
 * Set hostname to allow us to discover the device easier.
 * Set username and password to protect your device remeber for later
@@ -24,12 +23,12 @@ In the general tab of settings we want to:
 
 ![](https://github.com/HarryMacheda/Lights/blob/main/Documentation/Images/Wiki/Set%20up/Installing%20Raspberry%20PI/Imager-Settings-General.png)
 
-## Services
+# Services
 Here we want to enable ssh and use password authentication.
 
 ![](https://github.com/HarryMacheda/Lights/blob/main/Documentation/Images/Wiki/Set%20up/Installing%20Raspberry%20PI/Imager-Settings-Services.png)
 
-## Setting up SPI Device
+# Setting up SPI Device
 Once you have imaged the sd card we now need to enable the spi device so we can communicate with the LEDS.
 To do this open the devices boot drive (the one you just imaged this may require removing the devices and reinserting it)
 
