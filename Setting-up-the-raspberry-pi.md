@@ -23,4 +23,12 @@ In the general tab of settings we want to:
 ## Services
 Here we want to enable ssh and use password authentication.
 ## setting up SPI Device
+Once you have imaged the sd card we now need to enable the spi device so we can communicate with the LEDS.
+To do this open the devices boot drive (the one you just imaged this may require removing the devices and reinserting it)
+
+* Open the config.txt file
+* Uncomment the line "dtparam=spi=on"
+* Add the two lines 
+    1. core_freq=250
+    2. core_freq_min=250
 
