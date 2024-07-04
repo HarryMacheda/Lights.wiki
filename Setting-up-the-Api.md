@@ -17,8 +17,18 @@ Then run to verify installation<br />
 
 # Install web app
 ## Building
+We need to change our publish to be able to run on the raspberryPi<br />
+In Visual Studio Right click project (RaspberryPiLights)
+> Click publish<br />
+> Pulish to folder<br />
+> Click show all settings<br />
+> Change target runtime to: ubuntu.16.04-arm<br /> 
+Then publish the project
 ## Transfer to Pi
-
+CD into the root of the project (folder containg all the cloned repo)
+Run this command to copy over the folders<br /> 
+`scp -r RaspberryPiLights/bin/Release/net6.0/publish/* pi@{your pis ip}:/home/pi/Source/LightApi`<br /> 
+You will need to enter your pi's password if configured
 # External connection
 ## Run api on start
 ## Start web server
